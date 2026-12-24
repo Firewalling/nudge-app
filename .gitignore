@@ -3,3 +3,16 @@
 node_modules/
 dist/
 nudge
+
+# Local environment and npm credentials
+.env
+.env.*
+!.env.example
+.npmrc
+
+# Local copies of reminder settings and Insights history
+/config.json
+/history.db
+/history.db-wal
+/history.db-shm
+/history.db-journal
